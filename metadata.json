@@ -1,0 +1,5 @@
+{
+  "name": "Snake DSA: Queue-Based Game",
+  "description": "A classic Snake game implemented using the Queue data structure to demonstrate real-time application of Data Structures and Algorithms in game development.",
+  "requestFramePermissions": []
+}
